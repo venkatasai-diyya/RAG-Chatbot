@@ -1,0 +1,9 @@
+[
+  { "name": "chunk_id",   "type": "STRING",  "mode": "REQUIRED", "description": "Unique chunk identifier" },
+  { "name": "doc_id",     "type": "STRING",  "mode": "REQUIRED", "description": "Parent document ID" },
+  { "name": "source",     "type": "STRING",  "mode": "REQUIRED", "description": "File path or GCS URI" },
+  { "name": "page",       "type": "INTEGER", "mode": "NULLABLE", "description": "Page number (PDF only)" },
+  { "name": "text",       "type": "STRING",  "mode": "REQUIRED", "description": "Raw chunk text" },
+  { "name": "embedding",  "type": "FLOAT64", "mode": "REPEATED", "description": "768-dim embedding vector from text-embedding-005" },
+  { "name": "indexed_at", "type": "TIMESTAMP","mode": "REQUIRED","description": "UTC timestamp when chunk was indexed" }
+]
